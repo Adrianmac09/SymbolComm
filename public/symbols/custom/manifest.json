@@ -1,0 +1,959 @@
+{
+ "set": "SymbolComm custom AAC set v0.2 (draft art, redrawn ambiguous symbols)",
+ "size": "256x256",
+ "background": "white",
+ "count": 95,
+ "symbols": [
+  {
+   "id": "want",
+   "word": "want",
+   "word_es": "quiero",
+   "category": "needs",
+   "file": "want.webp",
+   "source_sheet": "b01",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "more",
+   "word": "more",
+   "word_es": "más",
+   "category": "needs",
+   "file": "more.webp",
+   "source_sheet": "r05",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "help",
+   "word": "help",
+   "word_es": "ayuda",
+   "category": "needs",
+   "file": "help.webp",
+   "source_sheet": "r06",
+   "quadrant": 1,
+   "revision": 2
+  },
+  {
+   "id": "stop",
+   "word": "stop",
+   "word_es": "para",
+   "category": "needs",
+   "file": "stop.webp",
+   "source_sheet": "b01",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "all-done",
+   "word": "all done",
+   "word_es": "terminé",
+   "category": "needs",
+   "file": "all-done.webp",
+   "source_sheet": "b02",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "please",
+   "word": "please",
+   "word_es": "por favor",
+   "category": "needs",
+   "file": "please.webp",
+   "source_sheet": "r01",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "mine",
+   "word": "mine",
+   "word_es": "mío",
+   "category": "needs",
+   "file": "mine.webp",
+   "source_sheet": "b02",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "need",
+   "word": "need",
+   "word_es": "necesito",
+   "category": "needs",
+   "file": "need.webp",
+   "source_sheet": "r07",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "wait",
+   "word": "wait",
+   "word_es": "espera",
+   "category": "needs",
+   "file": "wait.webp",
+   "source_sheet": "r07",
+   "quadrant": 3,
+   "revision": 2
+  },
+  {
+   "id": "now",
+   "word": "now",
+   "word_es": "ahora",
+   "category": "needs",
+   "file": "now.webp",
+   "source_sheet": "r02",
+   "quadrant": 3,
+   "revision": 2
+  },
+  {
+   "id": "again",
+   "word": "again",
+   "word_es": "otra vez",
+   "category": "needs",
+   "file": "again.webp",
+   "source_sheet": "r03",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "big",
+   "word": "big",
+   "word_es": "grande",
+   "category": "needs",
+   "file": "big.webp",
+   "source_sheet": "r02",
+   "quadrant": 1,
+   "revision": 2
+  },
+  {
+   "id": "little",
+   "word": "little",
+   "word_es": "pequeño",
+   "category": "needs",
+   "file": "little.webp",
+   "source_sheet": "r02",
+   "quadrant": 2,
+   "revision": 2
+  },
+  {
+   "id": "hot",
+   "word": "hot",
+   "word_es": "caliente",
+   "category": "needs",
+   "file": "hot.webp",
+   "source_sheet": "b04",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "cold",
+   "word": "cold",
+   "word_es": "frío",
+   "category": "needs",
+   "file": "cold.webp",
+   "source_sheet": "b04",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "on",
+   "word": "on",
+   "word_es": "puesto",
+   "category": "needs",
+   "file": "on.webp",
+   "source_sheet": "b04",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "off",
+   "word": "off",
+   "word_es": "apagado",
+   "category": "needs",
+   "file": "off.webp",
+   "source_sheet": "b05",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "i",
+   "word": "I",
+   "word_es": "yo",
+   "category": "people",
+   "file": "i.webp",
+   "source_sheet": "b05",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "you",
+   "word": "you",
+   "word_es": "tú",
+   "category": "people",
+   "file": "you.webp",
+   "source_sheet": "b05",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "we",
+   "word": "we",
+   "word_es": "nosotros",
+   "category": "people",
+   "file": "we.webp",
+   "source_sheet": "b05",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "mom",
+   "word": "mom",
+   "word_es": "mamá",
+   "category": "people",
+   "file": "mom.webp",
+   "source_sheet": "b06",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "dad",
+   "word": "dad",
+   "word_es": "papá",
+   "category": "people",
+   "file": "dad.webp",
+   "source_sheet": "b06",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "friend",
+   "word": "friend",
+   "word_es": "amigo",
+   "category": "people",
+   "file": "friend.webp",
+   "source_sheet": "b06",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "teacher",
+   "word": "teacher",
+   "word_es": "profe",
+   "category": "people",
+   "file": "teacher.webp",
+   "source_sheet": "b06",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "baby",
+   "word": "baby",
+   "word_es": "bebé",
+   "category": "people",
+   "file": "baby.webp",
+   "source_sheet": "b07",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "family",
+   "word": "family",
+   "word_es": "familia",
+   "category": "people",
+   "file": "family.webp",
+   "source_sheet": "b07",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "go",
+   "word": "go",
+   "word_es": "vamos",
+   "category": "actions",
+   "file": "go.webp",
+   "source_sheet": "r08",
+   "quadrant": 1,
+   "revision": 2
+  },
+  {
+   "id": "eat",
+   "word": "eat",
+   "word_es": "comer",
+   "category": "actions",
+   "file": "eat.webp",
+   "source_sheet": "b07",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "drink",
+   "word": "drink",
+   "word_es": "beber",
+   "category": "actions",
+   "file": "drink.webp",
+   "source_sheet": "b08",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "play",
+   "word": "play",
+   "word_es": "jugar",
+   "category": "actions",
+   "file": "play.webp",
+   "source_sheet": "b08",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "like",
+   "word": "like",
+   "word_es": "me gusta",
+   "category": "actions",
+   "file": "like.webp",
+   "source_sheet": "r04",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "see",
+   "word": "see",
+   "word_es": "ver",
+   "category": "actions",
+   "file": "see.webp",
+   "source_sheet": "b26",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "come",
+   "word": "come",
+   "word_es": "ven",
+   "category": "actions",
+   "file": "come.webp",
+   "source_sheet": "r08",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "get",
+   "word": "get",
+   "word_es": "toma",
+   "category": "actions",
+   "file": "get.webp",
+   "source_sheet": "r05",
+   "quadrant": 2,
+   "revision": 2
+  },
+  {
+   "id": "give",
+   "word": "give",
+   "word_es": "da",
+   "category": "actions",
+   "file": "give.webp",
+   "source_sheet": "r06",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "open",
+   "word": "open",
+   "word_es": "abre",
+   "category": "actions",
+   "file": "open.webp",
+   "source_sheet": "b09",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "close",
+   "word": "close",
+   "word_es": "cierra",
+   "category": "actions",
+   "file": "close.webp",
+   "source_sheet": "b10",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "sit",
+   "word": "sit",
+   "word_es": "sienta",
+   "category": "actions",
+   "file": "sit.webp",
+   "source_sheet": "b10",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "sleep",
+   "word": "sleep",
+   "word_es": "dormir",
+   "category": "actions",
+   "file": "sleep.webp",
+   "source_sheet": "b10",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "wash",
+   "word": "wash",
+   "word_es": "lavar",
+   "category": "actions",
+   "file": "wash.webp",
+   "source_sheet": "b10",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "listen",
+   "word": "listen",
+   "word_es": "escucha",
+   "category": "actions",
+   "file": "listen.webp",
+   "source_sheet": "b11",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "read",
+   "word": "read",
+   "word_es": "lee",
+   "category": "actions",
+   "file": "read.webp",
+   "source_sheet": "b11",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "walk",
+   "word": "walk",
+   "word_es": "camina",
+   "category": "actions",
+   "file": "walk.webp",
+   "source_sheet": "b11",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "up",
+   "word": "up",
+   "word_es": "arriba",
+   "category": "actions",
+   "file": "up.webp",
+   "source_sheet": "b11",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "down",
+   "word": "down",
+   "word_es": "abajo",
+   "category": "actions",
+   "file": "down.webp",
+   "source_sheet": "b12",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "in",
+   "word": "in",
+   "word_es": "dentro",
+   "category": "actions",
+   "file": "in.webp",
+   "source_sheet": "r07",
+   "quadrant": 1,
+   "revision": 2
+  },
+  {
+   "id": "out",
+   "word": "out",
+   "word_es": "fuera",
+   "category": "actions",
+   "file": "out.webp",
+   "source_sheet": "r07",
+   "quadrant": 2,
+   "revision": 2
+  },
+  {
+   "id": "feel",
+   "word": "feel",
+   "word_es": "siento",
+   "category": "emotions",
+   "file": "feel.webp",
+   "source_sheet": "r01",
+   "quadrant": 2,
+   "revision": 2
+  },
+  {
+   "id": "happy",
+   "word": "happy",
+   "word_es": "feliz",
+   "category": "emotions",
+   "file": "happy.webp",
+   "source_sheet": "b13",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "sad",
+   "word": "sad",
+   "word_es": "triste",
+   "category": "emotions",
+   "file": "sad.webp",
+   "source_sheet": "b13",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "angry",
+   "word": "angry",
+   "word_es": "enojado",
+   "category": "emotions",
+   "file": "angry.webp",
+   "source_sheet": "b13",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "scared",
+   "word": "scared",
+   "word_es": "miedo",
+   "category": "emotions",
+   "file": "scared.webp",
+   "source_sheet": "b13",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "tired",
+   "word": "tired",
+   "word_es": "cansado",
+   "category": "emotions",
+   "file": "tired.webp",
+   "source_sheet": "b14",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "hurt",
+   "word": "hurt",
+   "word_es": "duele",
+   "category": "emotions",
+   "file": "hurt.webp",
+   "source_sheet": "b14",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "excited",
+   "word": "excited",
+   "word_es": "emocionado",
+   "category": "emotions",
+   "file": "excited.webp",
+   "source_sheet": "b14",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "quiet",
+   "word": "quiet",
+   "word_es": "silencio",
+   "category": "emotions",
+   "file": "quiet.webp",
+   "source_sheet": "b14",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "love",
+   "word": "love",
+   "word_es": "amor",
+   "category": "emotions",
+   "file": "love.webp",
+   "source_sheet": "b15",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "sick",
+   "word": "sick",
+   "word_es": "enfermo",
+   "category": "emotions",
+   "file": "sick.webp",
+   "source_sheet": "b15",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "ball",
+   "word": "ball",
+   "word_es": "pelota",
+   "category": "objects",
+   "file": "ball.webp",
+   "source_sheet": "b16",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "book",
+   "word": "book",
+   "word_es": "libro",
+   "category": "objects",
+   "file": "book.webp",
+   "source_sheet": "b16",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "toy",
+   "word": "toy",
+   "word_es": "juguete",
+   "category": "objects",
+   "file": "toy.webp",
+   "source_sheet": "b16",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "car",
+   "word": "car",
+   "word_es": "carro",
+   "category": "objects",
+   "file": "car.webp",
+   "source_sheet": "b16",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "phone",
+   "word": "phone",
+   "word_es": "teléfono",
+   "category": "objects",
+   "file": "phone.webp",
+   "source_sheet": "b17",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "computer",
+   "word": "computer",
+   "word_es": "computadora",
+   "category": "objects",
+   "file": "computer.webp",
+   "source_sheet": "b17",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "shoes",
+   "word": "shoes",
+   "word_es": "zapatos",
+   "category": "objects",
+   "file": "shoes.webp",
+   "source_sheet": "b17",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "blanket",
+   "word": "blanket",
+   "word_es": "manta",
+   "category": "objects",
+   "file": "blanket.webp",
+   "source_sheet": "b17",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "crayon",
+   "word": "crayon",
+   "word_es": "crayón",
+   "category": "objects",
+   "file": "crayon.webp",
+   "source_sheet": "b18",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "blocks",
+   "word": "blocks",
+   "word_es": "bloques",
+   "category": "objects",
+   "file": "blocks.webp",
+   "source_sheet": "b18",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "apple",
+   "word": "apple",
+   "word_es": "manzana",
+   "category": "food",
+   "file": "apple.webp",
+   "source_sheet": "b18",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "water",
+   "word": "water",
+   "word_es": "agua",
+   "category": "food",
+   "file": "water.webp",
+   "source_sheet": "b18",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "milk",
+   "word": "milk",
+   "word_es": "leche",
+   "category": "food",
+   "file": "milk.webp",
+   "source_sheet": "b19",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "cookie",
+   "word": "cookie",
+   "word_es": "galleta",
+   "category": "food",
+   "file": "cookie.webp",
+   "source_sheet": "b19",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "banana",
+   "word": "banana",
+   "word_es": "plátano",
+   "category": "food",
+   "file": "banana.webp",
+   "source_sheet": "b19",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "juice",
+   "word": "juice",
+   "word_es": "jugo",
+   "category": "food",
+   "file": "juice.webp",
+   "source_sheet": "b19",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "snack",
+   "word": "snack",
+   "word_es": "merienda",
+   "category": "food",
+   "file": "snack.webp",
+   "source_sheet": "r04",
+   "quadrant": 3,
+   "revision": 2
+  },
+  {
+   "id": "sandwich",
+   "word": "sandwich",
+   "word_es": "sándwich",
+   "category": "food",
+   "file": "sandwich.webp",
+   "source_sheet": "b20",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "cracker",
+   "word": "cracker",
+   "word_es": "cracker",
+   "category": "food",
+   "file": "cracker.webp",
+   "source_sheet": "r06",
+   "quadrant": 3,
+   "revision": 2
+  },
+  {
+   "id": "yogurt",
+   "word": "yogurt",
+   "word_es": "yogur",
+   "category": "food",
+   "file": "yogurt.webp",
+   "source_sheet": "b20",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "home",
+   "word": "home",
+   "word_es": "casa",
+   "category": "places",
+   "file": "home.webp",
+   "source_sheet": "b21",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "school",
+   "word": "school",
+   "word_es": "cole",
+   "category": "places",
+   "file": "school.webp",
+   "source_sheet": "b21",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "swing",
+   "word": "swing",
+   "word_es": "columpio",
+   "category": "places",
+   "file": "swing.webp",
+   "source_sheet": "b21",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "bathroom",
+   "word": "bathroom",
+   "word_es": "baño",
+   "category": "places",
+   "file": "bathroom.webp",
+   "source_sheet": "b21",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "outside",
+   "word": "outside",
+   "word_es": "afuera",
+   "category": "places",
+   "file": "outside.webp",
+   "source_sheet": "b22",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "store",
+   "word": "store",
+   "word_es": "tienda",
+   "category": "places",
+   "file": "store.webp",
+   "source_sheet": "b22",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "room",
+   "word": "room",
+   "word_es": "cuarto",
+   "category": "places",
+   "file": "room.webp",
+   "source_sheet": "r04",
+   "quadrant": 2,
+   "revision": 2
+  },
+  {
+   "id": "bed",
+   "word": "bed",
+   "word_es": "cama",
+   "category": "places",
+   "file": "bed.webp",
+   "source_sheet": "r04",
+   "quadrant": 1,
+   "revision": 2
+  },
+  {
+   "id": "kitchen",
+   "word": "kitchen",
+   "word_es": "cocina",
+   "category": "places",
+   "file": "kitchen.webp",
+   "source_sheet": "b23",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "yes",
+   "word": "yes",
+   "word_es": "sí",
+   "category": "social",
+   "file": "yes.webp",
+   "source_sheet": "b23",
+   "quadrant": 1,
+   "revision": 1
+  },
+  {
+   "id": "no",
+   "word": "no",
+   "word_es": "no",
+   "category": "social",
+   "file": "no.webp",
+   "source_sheet": "b23",
+   "quadrant": 2,
+   "revision": 1
+  },
+  {
+   "id": "hi",
+   "word": "hi",
+   "word_es": "hola",
+   "category": "social",
+   "file": "hi.webp",
+   "source_sheet": "b23",
+   "quadrant": 3,
+   "revision": 1
+  },
+  {
+   "id": "bye",
+   "word": "bye",
+   "word_es": "adiós",
+   "category": "social",
+   "file": "bye.webp",
+   "source_sheet": "b24",
+   "quadrant": 0,
+   "revision": 1
+  },
+  {
+   "id": "thank-you",
+   "word": "thank you",
+   "word_es": "gracias",
+   "category": "social",
+   "file": "thank-you.webp",
+   "source_sheet": "r02",
+   "quadrant": 0,
+   "revision": 2
+  },
+  {
+   "id": "sorry",
+   "word": "sorry",
+   "word_es": "perdón",
+   "category": "social",
+   "file": "sorry.webp",
+   "source_sheet": "r01",
+   "quadrant": 1,
+   "revision": 2
+  },
+  {
+   "id": "good",
+   "word": "good",
+   "word_es": "bien",
+   "category": "social",
+   "file": "good.webp",
+   "source_sheet": "r03",
+   "quadrant": 3,
+   "revision": 2
+  },
+  {
+   "id": "wow",
+   "word": "wow",
+   "word_es": "guau",
+   "category": "social",
+   "file": "wow.webp",
+   "source_sheet": "b25",
+   "quadrant": 0,
+   "revision": 1
+  }
+ ],
+ "format": "webp"
+}
