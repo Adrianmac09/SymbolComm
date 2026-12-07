@@ -17,13 +17,15 @@ Repository: [github.com/Adrianmac09/SymbolComm](https://github.com/Adrianmac09/S
 - English and Spanish labels, dark mode, adjustable symbol size, and a calm high-contrast palette.
 - Installable PWA. A production build caches the app shell and symbols for offline use.
 
-The starter set has 95 symbols. Eighty-three are unmodified [Mulberry Symbols](https://mulberrysymbols.org). Twelve gap pictures (you, we, stop, please, thank you, sorry, feel, mine, need, again, friend, bye) were drawn for SymbolComm.
+The starter set has 95 symbols. The pictures on the default board are a custom SymbolComm set in `public/symbols/custom/`.
 
 ## Screenshots
 
 ### Board
 
-![SymbolComm board with category progress, core symbols, and a welcome from Pip](docs/screenshots/dashboard.png)
+![SymbolComm board on a phone, with the custom want and more symbols](docs/screenshots/board-phone.png)
+
+![SymbolComm board on a tablet, with the custom core symbols](docs/screenshots/board-tablet.png)
 
 ### Message builder
 
@@ -69,14 +71,11 @@ See [PRIVACY.md](PRIVACY.md). SymbolComm does not send a child's words, photos, 
 
 ## Symbols and licenses
 
-| Part | License |
-| --- | --- |
-| Application code, and the original gap pictures in `public/symbols/original/` | [MIT](LICENSE) |
-| Mulberry files in `public/symbols/mulberry/` | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+The application code is [MIT](LICENSE).
 
-Mulberry Symbols are by Steve Lee (copyright 2018–2026). These copies are unmodified. Source: [mulberrysymbols.org](https://mulberrysymbols.org) and [github.com/mulberrysymbols/mulberry-symbols](https://github.com/mulberrysymbols/mulberry-symbols) (`fa94a93`). Attribution and the upstream license notice are in [`public/symbols/mulberry/`](public/symbols/mulberry/ATTRIBUTION.md).
+The default pictures are a custom SymbolComm set in `public/symbols/custom/` (95 WebP files, one per symbol id).
 
-CC BY-SA allows the pictures to be used in a product that is sold, as long as attribution stays with the files and any modified Mulberry symbol remains under CC BY-SA 4.0. The MIT license on the code does not relicense those files.
+TODO: Confirm the image generator's terms before adding a license or ownership claim for the pictures in `public/symbols/custom/`. Do not treat those files as MIT until that is settled.
 
 Parent photos added in the app stay on the device and are not part of this repository.
 

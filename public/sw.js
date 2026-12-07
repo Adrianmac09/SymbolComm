@@ -1,5 +1,27 @@
-const CACHE = "symbolcomm-shell-v1";
-const PRECACHE = ["/", "/dashboard", "/builder", "/modules", "/admin", "/privacy", "/manifest.webmanifest", "/icon-192.png", "/icon-512.png"];
+const CACHE = "symbolcomm-shell-v2";
+const CUSTOM_SYMBOLS = [
+  "again", "all-done", "angry", "apple", "baby", "ball", "banana", "bathroom", "bed", "big",
+  "blanket", "blocks", "book", "bye", "car", "close", "cold", "come", "computer", "cookie",
+  "cracker", "crayon", "dad", "down", "drink", "eat", "excited", "family", "feel", "friend",
+  "get", "give", "go", "good", "happy", "help", "hi", "home", "hot", "hurt", "i", "in",
+  "juice", "kitchen", "like", "listen", "little", "love", "milk", "mine", "mom", "more",
+  "need", "no", "now", "off", "on", "open", "out", "outside", "phone", "play", "please",
+  "quiet", "read", "room", "sad", "sandwich", "scared", "school", "see", "shoes", "sick",
+  "sit", "sleep", "snack", "sorry", "stop", "store", "swing", "teacher", "thank-you",
+  "tired", "toy", "up", "wait", "walk", "want", "wash", "water", "we", "wow", "yes", "yogurt", "you",
+];
+const PRECACHE = [
+  "/",
+  "/dashboard",
+  "/builder",
+  "/modules",
+  "/admin",
+  "/privacy",
+  "/manifest.webmanifest",
+  "/icon-192.png",
+  "/icon-512.png",
+  ...CUSTOM_SYMBOLS.map((id) => `/symbols/custom/${id}.webp`),
+];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

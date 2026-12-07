@@ -162,11 +162,9 @@ const en = {
   disclaimer:
     "SymbolComm is a communication and learning tool. It is not a medical device and it is not medical advice.",
   privacyLink: "Privacy",
-  mulberryCredit:
-    "Most pictures are Mulberry Symbols by Steve Lee, used unmodified under CC BY-SA 4.0. Source: mulberrysymbols.org.",
-  originalCredit: "A few gap pictures were drawn for SymbolComm and are covered by the MIT license.",
-  licenseNote:
-    "Changed Mulberry pictures must stay under CC BY-SA 4.0. The app code is MIT and does not relicense the Mulberry files.",
+  mulberryCredit: "The pictures on this board are a custom SymbolComm set.",
+  originalCredit: "The pictures on this board are a custom SymbolComm set.",
+  licenseNote: "The app code is MIT. A license for the symbol pictures is not stated here.",
   offline: "You are offline. Boards saved on this device still open. Photos you already added stay here too.",
   install: "Install app",
   footerDisclaimer: "Not a medical device. Not medical advice.",
@@ -367,11 +365,9 @@ const es: Record<keyof typeof en, string> = {
   disclaimer:
     "SymbolComm es una herramienta de comunicación y aprendizaje. No es un dispositivo médico y no es consejo médico.",
   privacyLink: "Privacidad",
-  mulberryCredit:
-    "La mayoría de las imágenes son Mulberry Symbols de Steve Lee, usadas sin cambios bajo CC BY-SA 4.0. Fuente: mulberrysymbols.org.",
-  originalCredit: "Algunas imágenes de relleno se dibujaron para SymbolComm y están bajo la licencia MIT.",
-  licenseNote:
-    "Si cambias una imagen Mulberry, ese cambio debe seguir bajo CC BY-SA 4.0. El código de la app es MIT y no cambia la licencia de esos archivos.",
+  mulberryCredit: "Las imágenes de este tablero son un conjunto propio de SymbolComm.",
+  originalCredit: "Las imágenes de este tablero son un conjunto propio de SymbolComm.",
+  licenseNote: "El código de la app es MIT. Aquí no se indica una licencia para las imágenes.",
   offline: "Estás sin conexión. Los tableros guardados en este dispositivo siguen abriendo. Las fotos que ya añadiste también se quedan aquí.",
   install: "Instalar app",
   footerDisclaimer: "No es un dispositivo médico. No es consejo médico.",

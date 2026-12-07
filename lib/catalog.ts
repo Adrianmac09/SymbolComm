@@ -11,7 +11,7 @@ export const CATEGORY_IDS = [
 
 export type CategoryId = (typeof CATEGORY_IDS)[number];
 
-export type SymbolSource = "mulberry" | "original";
+export type SymbolSource = "mulberry" | "original" | "custom";
 
 export type StarterSymbol = {
   id: string;
@@ -52,7 +52,7 @@ const o = (
   es: string,
 ): StarterSymbol => ({ id, file, source: "original", category, core, en, es });
 
-export const STARTER: StarterSymbol[] = [
+const BASE: StarterSymbol[] = [
   m("want", "want_,_to.svg", "needs", true, "want", "quiero"),
   m("more", "more.svg", "needs", true, "more", "más"),
   m("help", "help_,_to.svg", "needs", true, "help", "ayuda"),
@@ -157,6 +157,12 @@ export const STARTER: StarterSymbol[] = [
   m("wow", "surprised_lady.svg", "social", true, "wow", "guau"),
 ];
 
+export const STARTER: StarterSymbol[] = BASE.map((item) => ({
+  ...item,
+  source: "custom" as const,
+  file: `${item.id}.webp`,
+}));
+
 const ids = STARTER.map((item) => item.id);
 if (new Set(ids).size !== ids.length) {
   throw new Error("Duplicate starter symbol id");
@@ -168,6 +174,7 @@ export const QUICK_IDS = {
 } as const;
 
 export function symbolUrl(source: SymbolSource, file: string): string {
+  if (source === "custom") return `/symbols/custom/${encodeURIComponent(file)}`;
   return `/symbols/${source}/${encodeURIComponent(file)}`;
 }
 

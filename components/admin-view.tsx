@@ -697,17 +697,8 @@ function AboutTab() {
       <p>{t.aboutBody}</p>
       <p className="font-bold">{t.disclaimer}</p>
       <p>{t.mulberryCredit}</p>
-      <p>{t.originalCredit}</p>
       <p>{t.licenseNote}</p>
       <p>
-        <a className="font-bold text-sc-primary" href="https://mulberrysymbols.org">
-          mulberrysymbols.org
-        </a>
-        {" · "}
-        <a className="font-bold text-sc-primary" href="https://creativecommons.org/licenses/by-sa/4.0/">
-          CC BY-SA 4.0
-        </a>
-        {" · "}
         <a className="font-bold text-sc-primary" href="https://github.com/Adrianmac09/SymbolComm">
           Adrianmac09/SymbolComm
         </a>
